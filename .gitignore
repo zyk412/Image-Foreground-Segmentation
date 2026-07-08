@@ -216,3 +216,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Visual Studio 规则
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.db
+*.opendb
+*.sdf
+*.opensdf
+*.VC.db
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.exp
+*.lib
